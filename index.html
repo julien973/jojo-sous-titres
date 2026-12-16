@@ -173,7 +173,7 @@ body { margin: 0; padding: 0 0 64px; min-height: 100vh; min-height: 100svh; over
 <meta name="theme-color" content="#05070f">
 <style id="theme-2026">
 /* ===== Thème 2026 — nuit futuriste ciel / violet (apparence uniquement) ===== */
-:root{color-scheme:dark}
+:root{color-scheme:dark}html:has(body.day){color-scheme:light}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
 ::selection{background:rgba(56,189,248,.35);color:#fff}
@@ -285,7 +285,7 @@ body.day .kpi .value{background:linear-gradient(120deg,#0284c7,#7c3aed);
 </style>
 </head>
 <body class="night">
-<script>try{if(localStorage.getItem("jojo-theme")==="day")document.body.className="day";}catch(e){}</script>
+<script>try{var t=localStorage.getItem("jojo-theme");if(t==="day"||(t!=="night"&&window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches))document.body.className="day";}catch(e){}</script>
 <div class="orbs" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
 <header class="topbar"><div class="topbar-inner">
 <span class="tb-brand" data-fr="🎬 JoJo — Sous-titres" data-en="🎬 JoJo — Subtitles">🎬 JoJo — Sous-titres</span>
